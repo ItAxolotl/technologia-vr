@@ -43,41 +43,18 @@ technologia-vr/
 
 ---
 
-## Jak pracować razem na GitHubie (szybka instrukcja)
+## Jak pracować razem na GitHubie (`github.dev` — szybka instrukcja)
 
-### 1. Jednorazowe pobranie projektu na swój komputer
-Każdy członek zespołu (po zaakceptowaniu zaproszenia do repozytorium) wpisuje w terminalu:
+### 1. Otwieranie edytora w przeglądarce
+Wejdź na stronę: **https://github.dev/ItAxolotl/technologia-vr** (albo na stronie repozytorium na GitHubie naciśnij kropkę `.` na klawiaturze).
 
-```bash
-git clone https://github.com/ItAxolotl/technologia-vr.git
-cd technologia-vr
-```
+### 2. Zanim zaczniesz pisać
+Odśwież stronę lub kliknij ikonę **Source Control** po lewej (rozgałęzienie) → menu `...` → **Pull**, żeby pobrać najnowsze zmiany od reszty zespołu.
 
-### 2. Praca na własnej gałęzi (branch), żeby nie nadpisywać sobie nawzajem kodu
-Zanim zaczniesz pisać kod, utwórz własną gałąź:
+### 3. Zapisywanie i wysyłanie zmian (**Commit & Push**)
+Po zakończeniu pracy **pamiętaj, żeby zapisać i wysłać zmiany na GitHuba**:
+1. Kliknij ikonę **Source Control** po lewej stronie (ikona rozgałęzienia z liczbą zmian).
+2. W polu wiadomości wpisz **pierwsze litery imienia i nazwiska oraz datę** (np. Jan Kowalski → `J.K. 3.12.2026`; możesz też dopisać krótko co zrobiłeś, np. `J.K. 3.12.2026 - podstrona gry`).
+3. Kliknij **Commit & Push** (lub ikonę `✓`, a potem **Sync Changes / Push**).
 
-```bash
-# Pobierz najnowsze zmiany z main
-git checkout main
-git pull
-
-# Utwórz swoją gałąź (przykład):
-git checkout -b jan/gry-rozrywka
-# lub np. jakub/praca, filip/szkielet-i-nauka
-```
-
-### 3. Zapisywanie i wysyłanie zmian na GitHuba
-Po wprowadzeniu zmian w swoich plikach:
-
-```bash
-git status
-git add .
-git commit -m "Krótki opis zmian, np. Dodanie podstrony Gry/Rozrywka"
-git push -u origin nazwa-twojej-galezi
-```
-
-### 4. Łączenie zmian (Pull Request)
-1. Wejdź na stronę repozytorium na GitHubie.
-2. Kliknij **Compare & pull request** przy swojej gałęzi.
-3. Utwórz **Pull Request** do gałęzi `main`.
-4. Lider / zespół przegląda zmiany i klika **Merge pull request**, żeby połączyć je ze wspólną wersją.
+> **Wskazówka:** Jeśli pracujesz lokalnie w terminalu (VS Code na komputerze), pamiętaj o `git pull` przed pracą oraz `git add .`, `git commit -m "J.K. 3.12.2026"` i `git push` po zakończeniu.
