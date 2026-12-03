@@ -15,6 +15,7 @@ Projekt zespołowy (HTML i CSS) w ramach zadania **„Uczymy innych – edukacyj
 | **Jakub Szypulski** | Lider | Zadbanie o detale i poprawność treści zapisanych na stronie |
 | **Filip Pieczyński** | Projektant | Szkielet strony |
 | **Jan Kujawa** | Tester | Wyszukanie informacji |
+| **Jan Wabich** | Do ustalenia | Do ustalenia |
 
 ---
 
