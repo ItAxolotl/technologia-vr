@@ -43,18 +43,26 @@ technologia-vr/
 
 ---
 
-## Jak pracować razem na GitHubie (`github.dev` — szybka instrukcja)
+## Jak pracować razem na GitHubie (GitHub Codespaces — szybka instrukcja)
 
-### 1. Otwieranie edytora w przeglądarce
-Wejdź na stronę: **https://github.dev/ItAxolotl/technologia-vr** (albo na stronie repozytorium na GitHubie naciśnij kropkę `.` na klawiaturze).
+### 1. Otwieranie edytora (GitHub Codespaces)
+1. Wejdź na stronę repozytorium: **https://github.com/ItAxolotl/technologia-vr**
+2. Kliknij zielony przycisk **Code** → zakładka **Codespaces**.
+3. Otwórz swój istniejący Codespace (jeśli już go masz) albo kliknij **Create codespace on main**.
 
 ### 2. Zanim zaczniesz pisać
-Odśwież stronę lub kliknij ikonę **Source Control** po lewej (rozgałęzienie) → menu `...` → **Pull**, żeby pobrać najnowsze zmiany od reszty zespołu.
+Pobierz najnowsze zmiany od reszty zespołu:
+- W zakładce **Source Control** po lewej kliknij `...` → **Pull** (albo w terminalu wpisz `git pull`).
 
-### 3. Zapisywanie i wysyłanie zmian (**Commit & Push**)
+### 3. Podgląd strony na żywo
+- Jeśli podgląd w ramce jest zablokowany przez przeglądarkę, otwórz go w nowej karcie: w dolnym panelu wejdź w zakładkę **Ports**, najedź na aktywny port (np. `3000` lub `5500`) i kliknij ikonę globusa (**Open in Browser**).
+
+### 4. Zapisywanie i wysyłanie zmian (**Commit & Push**)
 Po zakończeniu pracy **pamiętaj, żeby zapisać i wysłać zmiany na GitHuba**:
 1. Kliknij ikonę **Source Control** po lewej stronie (ikona rozgałęzienia z liczbą zmian).
-2. W polu wiadomości wpisz **pierwsze litery imienia i nazwiska oraz datę** (np. Jan Kowalski → `J.K. 3.12.2026`; możesz też dopisać krótko co zrobiłeś, np. `J.K. 3.12.2026 - podstrona gry`).
+2. W polu wiadomości wpisz **pierwsze litery imienia i nazwiska oraz datę** (np. Jan Kowalski → `J.K. 17.12.2026`; możesz też dopisać krótko co zrobiłeś, np. `J.K. 17.12.2026 - podstrona gry`).
 3. Kliknij **Commit & Push** (lub ikonę `✓`, a potem **Sync Changes / Push**).
+4. **Sprawdź na końcu**, czy na stronie **https://github.com/ItAxolotl/technologia-vr** widać Twoje nowe pliki/zmiany.
 
-> **Wskazówka:** Jeśli pracujesz lokalnie w terminalu (VS Code na komputerze), pamiętaj o `git pull` przed pracą oraz `git add .`, `git commit -m "J.K. 3.12.2026"` i `git push` po zakończeniu.
+> **Wskazówka (terminal):** Zamiast klikać w Source Control, możesz też wpisać w terminalu (`Terminal → New Terminal`):
+> `git add .` → `git commit -m "J.K. 17.12.2026"` → `git pull --rebase origin main` → `git push origin main`
