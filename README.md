@@ -57,6 +57,13 @@ Otwórz terminal (`Terminal → New Terminal`) i wpisz tę komendę, żeby Git a
 git config pull.rebase false
 ```
 
+Jeśli wyskoczy błąd o rozjechanych gałęziach (*divergent branches*), od razu po powyższej komendzie wpisz:
+
+```bash
+git pull --no-edit origin main
+git push origin main
+```
+
 *(Dodatkowo w ustawieniach `Ctrl + ,` warto ustawić `Git: Autofetch` na `true`).*
 
 ### 3. Zanim zaczniesz pisać
