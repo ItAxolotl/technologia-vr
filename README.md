@@ -50,14 +50,25 @@ technologia-vr/
 2. Kliknij zielony przycisk **Code** → zakładka **Codespaces**.
 3. Otwórz swój istniejący Codespace (jeśli już go masz) albo kliknij **Create codespace on main**.
 
-### 2. Zanim zaczniesz pisać
+### 2. Jednorazowa konfiguracja (zrób to raz w swoim Codespace)
+Otwórz terminal (`Terminal → New Terminal`) i wpisz tę komendę, żeby Git automatycznie łączył zmiany bez błędów o rozjechanych gałęziach:
+
+```bash
+git config pull.rebase false
+```
+
+*(Dodatkowo w ustawieniach `Ctrl + ,` warto ustawić `Git: Autofetch` na `true`).*
+
+### 3. Zanim zaczniesz pisać
 Pobierz najnowsze zmiany od reszty zespołu:
 - W zakładce **Source Control** po lewej kliknij `...` → **Pull** (albo w terminalu wpisz `git pull`).
 
-### 3. Podgląd strony na żywo
-- Jeśli podgląd w ramce jest zablokowany przez przeglądarkę, otwórz go w nowej karcie: w dolnym panelu wejdź w zakładkę **Ports**, najedź na aktywny port (np. `3000` lub `5500`) i kliknij ikonę globusa (**Open in Browser**).
+### 4. Podgląd strony na żywo
+- Zainstaluj w Codespace rozszerzenie **Live Server** (*Ritwick Dey*) i kliknij **Go Live** w prawym dolnym rogu.
+- W dolnym panelu wejdź w zakładkę **Ports**, najedź na aktywny port (np. `5500`) i kliknij ikonę globusa (**Open in Browser**).
+- Jeśli w głównym folderze nie ma jeszcze `index.html`, dopisz w adresie przeglądarki ścieżkę do swojego pliku, np. `/pages/medycyna.html`.
 
-### 4. Zapisywanie i wysyłanie zmian (**Commit & Push**)
+### 5. Zapisywanie i wysyłanie zmian (**Commit & Push**)
 Po zakończeniu pracy **pamiętaj, żeby zapisać i wysłać zmiany na GitHuba**:
 1. Kliknij ikonę **Source Control** po lewej stronie (ikona rozgałęzienia z liczbą zmian).
 2. W polu wiadomości wpisz **pierwsze litery imienia i nazwiska oraz datę** (np. Jan Kowalski → `J.K. 17.12.2026`; możesz też dopisać krótko co zrobiłeś, np. `J.K. 17.12.2026 - podstrona gry`).
